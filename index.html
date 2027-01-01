@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027 — Choose Your Language</title>
+  <meta name="description" content="Celebrate New Year 2027 across 10 cultures and languages with bespoke interactive experiences, music, and personalized greeting cards.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Load refined display + native script webfonts for all 10 language names -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&family=Nanum+Myeongjo:wght@700&family=Noto+Sans+Devanagari:wght@600&family=Noto+Serif+JP:wght@600&family=Noto+Serif+SC:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="selector-page">
+  <!-- Ambient stardust and distant celebratory sparkles -->
+  <canvas id="selector-canvas" aria-hidden="true"></canvas>
+  <div class="selector-aura" aria-hidden="true"></div>
+  <div class="selector-grain" aria-hidden="true"></div>
+
+  <!-- Smooth page exit overlay -->
+  <div id="page-transition" class="page-transition" aria-hidden="true"></div>
+
+  <main class="selector-shell">
+    <header class="selector-header">
+      <div class="year-pill" aria-label="Year 2027">
+        <span class="year-line" aria-hidden="true"></span>
+        <span class="year-text">2027</span>
+        <span class="year-line" aria-hidden="true"></span>
+      </div>
+      <h1 class="selector-title">Happy New Year</h1>
+      <p class="selector-subtitle">
+        Ten cultures, ten interactive celebrations. Choose a language to open a personalized greeting experience.
+      </p>
+    </header>
+
+    <!-- 10 clickable language cards rendered by js/index-page.js -->
+    <section id="language-grid" class="language-grid" aria-label="Choose a language for your New Year 2027 greeting"></section>
+
+    <footer class="selector-footer">
+      <p>Crafted with warmth for 2027 &middot; Works offline with no tracking &middot; Honors reduced-motion preferences</p>
+    </footer>
+  </main>
+
+  <script src="js/registry.js"></script>
+  <script src="js/data/batch1.js"></script>
+  <script src="js/data/batch2.js"></script>
+  <script src="js/data/batch3.js"></script>
+  <script src="js/index-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027</title>
+  <meta name="description" content="A personalized, culturally inspired Happy New Year 2027 greeting experience with music, photo gallery, and traditional motifs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Language-specific Google Fonts link populated dynamically by greeting-app.js -->
+  <link id="dynamic-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/host-stage.css">
+</head>
+<body class="greeting-body">
+  <!-- Full-viewport subtle cultural pattern backdrop -->
+  <div id="cultural-pattern-layer" class="cultural-pattern-layer" aria-hidden="true"></div>
+  <!-- Top & bottom decorative cultural border ribbons -->
+  <div id="cultural-border-top" class="cultural-border-strip cultural-border-top" aria-hidden="true"></div>
+  <!-- Full-viewport ambient animation canvas (petals, snow, fireworks, bubbles, stars) -->
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+  <!-- Burst canvas used for interactive celebration effects -->
+  <canvas id="celebration-canvas" class="celebration-canvas" aria-hidden="true"></canvas>
+  <!-- Page transition curtain tailored per culture -->
+  <div id="transition-curtain" class="transition-curtain" aria-hidden="true"></div>
+
+  <!-- Top floating control bar with play/pause & volume control -->
+  <header class="top-bar" role="banner">
+    <a id="btn-back" class="ctrl-btn ctrl-back" href="index.html">
+      <span class="ctrl-icon" aria-hidden="true">&#8592;</span>
+      <span id="label-back">Back</span>
+    </a>
+
+    <div class="top-bar-actions">
+      <div class="music-control-group" role="group" aria-label="Music controls">
+        <button id="btn-music" class="ctrl-btn music-toggle-btn" type="button" aria-pressed="false">
+          <span id="music-icon" class="ctrl-icon" aria-hidden="true">&#9834;</span>
+          <span id="label-music">Music: Off</span>
+        </button>
+        <div class="volume-wrap">
+          <label for="volume-slider" id="label-volume" class="sr-only">Volume</label>
+          <input
+            id="volume-slider"
+            class="volume-slider"
+            type="range"
+            min="0"
+            max="100"
+            value="55"
+            aria-label="Volume"
+          >
+        </div>
+      </div>
+      <button id="btn-change-name" class="ctrl-btn" type="button">
+        <span class="ctrl-icon" aria-hidden="true">&#9998;</span>
+        <span id="label-change-name">Change name</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="greeting-main" class="greeting-main">
+    <!-- Full-screen parallax hero with bespoke SVG/CSS scenery per language -->
+    <section id="hero-section" class="hero-section">
+      <div id="hero-scenery" class="hero-scenery" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div id="hero-badge" class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          <span id="hero-year-label">2027</span>
+        </div>
+
+        <!-- Large animated greeting (switches to personalized congratulation when name is provided) -->
+        <h1 id="hero-greeting" class="hero-greeting" aria-live="polite"></h1>
+
+        <!-- Dedicated congratulation subtitle shown when personalized -->
+        <p id="hero-personal-note" class="hero-personal-note" hidden></p>
+
+        <!-- Warm 2-3 line wish -->
+        <p id="hero-wish" class="hero-wish"></p>
+
+        <!-- Live audio source status chip (shows when playing) -->
+        <p id="music-status-pill" class="music-status-pill" aria-live="polite" hidden></p>
+
+        <!-- Scroll cue to signature interactive feature -->
+        <div class="hero-cta-row">
+          <button id="btn-scroll-feature" class="primary-btn" type="button">
+            <span id="label-scroll-feature">Explore</span>
+            <span class="btn-arrow" aria-hidden="true">&#8595;</span>
+          </button>
+          <button id="btn-hero-download" class="ghost-btn" type="button">
+            <span id="label-hero-download">Download card</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Star Virtual Host Stage (AI Assistant) -->
+    <section id="host-section" class="content-section host-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span id="host-kicker" class="section-kicker"></span>
+          <h2 id="host-title" class="section-title"></h2>
+          <p id="host-subtitle" class="section-subtitle"></p>
+        </div>
+        <div id="host-stage" class="host-stage-card cultural-frame"></div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Famous Festive Song Player -->
+    <section id="song-section" class="content-section song-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span id="song-kicker" class="section-kicker"></span>
+          <h2 id="song-title" class="section-title"></h2>
+          <p id="song-subtitle" class="section-subtitle"></p>
+        </div>
+        <div id="song-player" class="song-card cultural-frame"></div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Bespoke signature interactive feature section -->
+    <section id="feature-section" class="content-section feature-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span id="feature-kicker" class="section-kicker"></span>
+          <h2 id="feature-title" class="section-title"></h2>
+          <p id="feature-subtitle" class="section-subtitle"></p>
+        </div>
+        <div id="feature-stage" class="feature-stage cultural-frame"></div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Cultural Photo Gallery (5 photos per language with SVG fallback & lightbox) -->
+    <section id="gallery-section" class="content-section gallery-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span id="gallery-kicker" class="section-kicker"></span>
+          <h2 id="gallery-title" class="section-title"></h2>
+          <p id="gallery-subtitle" class="section-subtitle"></p>
+        </div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Cultural celebration note in the selected language -->
+    <section id="culture-section" class="content-section culture-section">
+      <div class="section-inner">
+        <div class="culture-card cultural-frame">
+          <div class="culture-emblem" id="culture-emblem" aria-hidden="true"></div>
+          <div class="culture-copy">
+            <span id="culture-kicker" class="section-kicker"></span>
+            <h2 id="culture-title" class="section-title"></h2>
+            <p id="culture-body" class="culture-body"></p>
+            <p id="culture-date-note" class="culture-date-note" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Personalize, Share Link & Download Greeting Card section -->
+    <section id="share-section" class="content-section share-section">
+      <div class="section-inner">
+        <div class="share-card cultural-frame">
+          <div class="share-head">
+            <span id="share-kicker" class="section-kicker"></span>
+            <h2 id="share-title" class="section-title"></h2>
+            <p id="share-subtitle" class="section-subtitle"></p>
+          </div>
+
+          <form id="share-form" class="share-form" autocomplete="off">
+            <label for="recipient-input" id="label-recipient" class="sr-only"></label>
+            <input
+              id="recipient-input"
+              class="text-input"
+              type="text"
+              maxlength="60"
+              inputmode="text"
+              spellcheck="false"
+            >
+            <button id="btn-apply-name" class="primary-btn" type="submit">
+              <span id="label-apply-name"></span>
+            </button>
+          </form>
+
+          <div class="share-actions">
+            <button id="btn-copy-link" class="secondary-btn" type="button">
+              <span class="ctrl-icon" aria-hidden="true">&#128279;</span>
+              <span id="label-copy-link"></span>
+            </button>
+            <button id="btn-download-card" class="secondary-btn" type="button">
+              <span class="ctrl-icon" aria-hidden="true">&#11015;</span>
+              <span id="label-download-card"></span>
+            </button>
+            <button id="btn-share-change" class="ghost-btn" type="button">
+              <span id="label-share-change"></span>
+            </button>
+          </div>
+
+          <div class="share-link-box" id="share-link-box">
+            <span id="share-link-preview" class="share-link-preview"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cultural-divider" data-divider-slot aria-hidden="true"></div>
+
+    <!-- Credits section listing every photo slot and music track -->
+    <section id="credits-section" class="content-section credits-section">
+      <div class="section-inner">
+        <div class="credits-card cultural-frame">
+          <div class="section-head">
+            <span id="credits-kicker" class="section-kicker"></span>
+            <h2 id="credits-title" class="section-title"></h2>
+            <p id="credits-subtitle" class="section-subtitle"></p>
+          </div>
+          <div id="credits-list" class="credits-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="greeting-footer">
+    <p id="footer-note"></p>
+  </footer>
+  <div id="cultural-border-bottom" class="cultural-border-strip cultural-border-bottom" aria-hidden="true"></div>
+
+  <!-- Full-screen Gallery Lightbox Viewer -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button id="lightbox-close" class="lightbox-icon-btn lightbox-close" type="button" aria-label="Close">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <div class="lightbox-stage">
+        <button id="lightbox-prev" class="lightbox-icon-btn lightbox-nav" type="button" aria-label="Previous">
+          <span aria-hidden="true">&#8249;</span>
+        </button>
+        <div id="lightbox-media" class="lightbox-media"></div>
+        <button id="lightbox-next" class="lightbox-icon-btn lightbox-nav" type="button" aria-label="Next">
+          <span aria-hidden="true">&#8250;</span>
+        </button>
+      </div>
+      <div class="lightbox-meta">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <span id="lightbox-counter" class="lightbox-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Themed Name Entry Popup (shown on arrival unless ?name= is already provided) -->
+  <div id="name-modal" class="name-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-subtitle" hidden>
+    <div class="name-modal-backdrop" id="modal-backdrop"></div>
+    <div class="name-modal-dialog cultural-frame">
+      <div class="modal-ornament" id="modal-ornament" aria-hidden="true"></div>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p id="modal-subtitle" class="modal-subtitle"></p>
+
+      <form id="modal-form" class="modal-form" autocomplete="off">
+        <label for="modal-name-input" id="modal-input-label" class="sr-only"></label>
+        <input
+          id="modal-name-input"
+          class="text-input modal-input"
+          type="text"
+          maxlength="60"
+          inputmode="text"
+          spellcheck="false"
+        >
+        <div class="modal-buttons">
+          <button id="modal-submit" class="primary-btn modal-submit-btn" type="submit"></button>
+          <button id="modal-skip" class="ghost-btn modal-skip-btn" type="button"></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Live toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Shared core scripts -->
+  <script src="js/registry.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/card-export.js"></script>
+
+  <!-- Language data batches (all 10 languages) -->
+  <script src="js/data/batch1.js"></script>
+  <script src="js/data/batch2.js"></script>
+  <script src="js/data/batch3.js"></script>
+
+  <!-- Media metadata (audio instrument labels, 5 gallery photos & credits per language) -->
+  <script src="js/media-data.js"></script>
+
+  <!-- Bespoke cultural patterns, dividers & SVG photo fallback artwork -->
+  <script src="js/cultural-art.js"></script>
+
+  <!-- Famous Festive Songs & Original Fictional Star Hosts -->
+  <script src="js/host-data.js"></script>
+  <script src="js/host-art.js"></script>
+  <script src="js/host-app.js"></script>
+
+  <!-- Bespoke scene & interactive feature batches -->
+  <script src="js/scenes/batch1.js"></script>
+  <script src="js/scenes/batch2.js"></script>
+  <script src="js/scenes/batch3.js"></script>
+
+  <!-- Greeting template controller -->
+  <script src="js/greeting-app.js"></script>
+</body>
+</html>

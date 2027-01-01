@@ -1,0 +1,1012 @@
+/* ==========================================================================
+   themes.css — 10 bespoke editorial designs, palettes, layouts & widgets
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. HINDI — Saffron, magenta, royal maroon, rangoli mandala & warm diya glow
+   -------------------------------------------------------------------------- */
+body[data-lang="hi"] {
+  --bg-page: #250618;
+  --bg-surface: rgba(58, 12, 34, 0.78);
+  --bg-surface-strong: rgba(46, 8, 28, 0.94);
+  --border-subtle: rgba(255, 196, 82, 0.34);
+  --border-strong: rgba(255, 184, 56, 0.72);
+  --text-primary: #fff7e6;
+  --text-secondary: #ffe2b3;
+  --text-muted: #e2b58b;
+  --accent-primary: #ff9d1c;
+  --accent-secondary: #ffd76a;
+  --accent-ink: #2b0915;
+  --glow-color: rgba(255, 148, 36, 0.42);
+  --font-display: 'Yatra One', 'Tiro Devanagari Hindi', serif;
+  --font-accent: 'Noto Sans Devanagari', sans-serif;
+  --font-body: 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(255, 140, 28, 0.25), transparent 52%),
+    radial-gradient(circle at 82% 70%, rgba(214, 34, 118, 0.28), transparent 55%),
+    linear-gradient(170deg, #34081d 0%, #240516 48%, #18030f 100%);
+}
+body[data-lang="hi"] .feature-stage,
+body[data-lang="hi"] .culture-card,
+body[data-lang="hi"] .share-card {
+  border-radius: 34px 12px 34px 12px;
+  border-color: rgba(255, 196, 82, 0.42);
+}
+body[data-lang="hi"] .hero-greeting {
+  font-size: clamp(2.15rem, 5.4vw, 4.4rem);
+  line-height: 1.32;
+  background: linear-gradient(180deg, #fff6dc 0%, #ffd25c 52%, #ff8b22 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 6px 24px rgba(255, 128, 22, 0.45));
+}
+
+/* --------------------------------------------------------------------------
+   2. JAPANESE — Red & white (kohaku), rising sun, Fuji, sakura & zen serenity
+   -------------------------------------------------------------------------- */
+body[data-lang="ja"] {
+  --bg-page: #faf3ea;
+  --bg-surface: rgba(255, 250, 244, 0.86);
+  --bg-surface-strong: rgba(255, 252, 248, 0.96);
+  --border-subtle: rgba(186, 36, 42, 0.22);
+  --border-strong: rgba(186, 36, 42, 0.56);
+  --text-primary: #2a1816;
+  --text-secondary: #5a3430;
+  --text-muted: #845954;
+  --accent-primary: #c4232c;
+  --accent-secondary: #e2484e;
+  --accent-ink: #fffaf5;
+  --glow-color: rgba(196, 35, 44, 0.24);
+  --font-display: 'Shippori Mincho', 'Noto Serif JP', serif;
+  --font-accent: 'Noto Serif JP', serif;
+  --font-body: 'Noto Sans JP', sans-serif;
+  background:
+    radial-gradient(circle at 50% 24%, rgba(212, 46, 52, 0.12), transparent 46%),
+    linear-gradient(180deg, #fff6ec 0%, #f9e6dc 52%, #f4ded5 100%);
+}
+body[data-lang="ja"] .hero-vignette {
+  background: radial-gradient(circle at 50% 42%, transparent 32%, rgba(162, 68, 62, 0.16) 100%);
+}
+body[data-lang="ja"] .hero-greeting {
+  text-shadow: 0 4px 20px rgba(255, 255, 255, 0.8);
+  font-size: clamp(2rem, 4.9vw, 4rem);
+  line-height: 1.38;
+  letter-spacing: 0.06em;
+  color: #8f161f;
+}
+body[data-lang="ja"] .hero-wish {
+  text-shadow: none;
+  color: #4f2a27;
+}
+body[data-lang="ja"] .hero-content {
+  align-items: center;
+}
+body[data-lang="ja"] .feature-stage,
+body[data-lang="ja"] .culture-card,
+body[data-lang="ja"] .share-card {
+  border-radius: 6px;
+  box-shadow: 0 18px 46px rgba(104, 34, 32, 0.14);
+}
+body[data-lang="ja"] .text-input {
+  background: rgba(255, 255, 255, 0.9);
+  color: #2a1816;
+}
+body[data-lang="ja"] .ghost-btn {
+  background: rgba(196, 35, 44, 0.08);
+  color: #7c1820;
+  border-color: rgba(196, 35, 44, 0.3);
+}
+body[data-lang="ja"] .share-link-box {
+  background: rgba(196, 35, 44, 0.07);
+  color: #6c3834;
+}
+body[data-lang="ja"] .name-plaque {
+  background: rgba(196, 35, 44, 0.09);
+  color: #8f161f;
+}
+body[data-lang="ja"] .interactive-status {
+  color: #9b1d26;
+}
+body[data-lang="ja"] .ctrl-btn {
+  box-shadow: 0 8px 20px rgba(96, 26, 26, 0.14);
+}
+body[data-lang="ja"] .name-modal-backdrop {
+  background: rgba(74, 24, 24, 0.48);
+}
+body[data-lang="ja"] .culture-date-note {
+  background: rgba(196, 35, 44, 0.08);
+}
+body[data-lang="ja"] .hero-personal-note {
+  color: #9b1d26;
+}
+
+/* --------------------------------------------------------------------------
+   3. CHINESE — Imperial crimson & burnished gold, lanterns & paper-cut lattice
+   -------------------------------------------------------------------------- */
+body[data-lang="zh"] {
+  --bg-page: #3b0509;
+  --bg-surface: rgba(88, 10, 16, 0.8);
+  --bg-surface-strong: rgba(70, 7, 13, 0.95);
+  --border-subtle: rgba(247, 203, 99, 0.36);
+  --border-strong: rgba(247, 203, 99, 0.78);
+  --text-primary: #fff4da;
+  --text-secondary: #ffe0a3;
+  --text-muted: #e5b77b;
+  --accent-primary: #f6c453;
+  --accent-secondary: #ffe69a;
+  --accent-ink: #42070c;
+  --glow-color: rgba(246, 196, 83, 0.44);
+  --font-display: 'Ma Shan Zheng', 'Noto Serif SC', serif;
+  --font-accent: 'Noto Serif SC', serif;
+  --font-body: 'Noto Sans SC', sans-serif;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(214, 40, 40, 0.36), transparent 55%),
+    linear-gradient(175deg, #680910 0%, #46060b 52%, #290306 100%);
+}
+body[data-lang="zh"] .hero-greeting {
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  letter-spacing: 0.14em;
+  background: linear-gradient(180deg, #fff5cc 0%, #ffd060 55%, #d99124 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 8px 26px rgba(246, 196, 83, 0.42));
+}
+body[data-lang="zh"] .feature-stage,
+body[data-lang="zh"] .culture-card,
+body[data-lang="zh"] .share-card {
+  border-radius: 14px;
+  outline: 1px solid rgba(247, 203, 99, 0.25);
+  outline-offset: -8px;
+}
+
+/* --------------------------------------------------------------------------
+   4. ENGLISH — Midnight blue & champagne gold, clock tower & grand fireworks
+   -------------------------------------------------------------------------- */
+body[data-lang="en"] {
+  --bg-page: #060b1f;
+  --bg-surface: rgba(12, 22, 54, 0.78);
+  --bg-surface-strong: rgba(9, 17, 44, 0.94);
+  --border-subtle: rgba(241, 204, 114, 0.28);
+  --border-strong: rgba(241, 204, 114, 0.68);
+  --text-primary: #fdf8eb;
+  --text-secondary: #e6dac0;
+  --text-muted: #b8aa8f;
+  --accent-primary: #f1c662;
+  --accent-secondary: #ffe8a8;
+  --accent-ink: #11152a;
+  --glow-color: rgba(241, 198, 98, 0.38);
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-accent: 'Cinzel', Georgia, serif;
+  --font-body: 'Inter', sans-serif;
+  background:
+    radial-gradient(ellipse 75% 55% at 50% 10%, rgba(241, 198, 98, 0.16), transparent 60%),
+    linear-gradient(180deg, #040818 0%, #0b1638 56%, #060b1f 100%);
+}
+body[data-lang="en"] .hero-greeting {
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+/* --------------------------------------------------------------------------
+   5. KOREAN — Obangsaek silk & hanok serenity, soft ivory, jade, rose & gold
+   -------------------------------------------------------------------------- */
+body[data-lang="ko"] {
+  --bg-page: #131c2e;
+  --bg-surface: rgba(24, 34, 56, 0.8);
+  --bg-surface-strong: rgba(19, 27, 46, 0.95);
+  --border-subtle: rgba(235, 192, 128, 0.3);
+  --border-strong: rgba(235, 192, 128, 0.66);
+  --text-primary: #fbf6ee;
+  --text-secondary: #eadbc6;
+  --text-muted: #bdaea0;
+  --accent-primary: #e8999c;
+  --accent-secondary: #f6cf8a;
+  --accent-ink: #1c1220;
+  --glow-color: rgba(232, 153, 156, 0.36);
+  --font-display: 'Nanum Myeongjo', 'Gowun Batang', serif;
+  --font-accent: 'Gowun Batang', serif;
+  --font-body: 'Noto Sans KR', sans-serif;
+  background:
+    radial-gradient(circle at 22% 24%, rgba(77, 158, 146, 0.22), transparent 50%),
+    radial-gradient(circle at 78% 22%, rgba(214, 94, 114, 0.2), transparent 50%),
+    linear-gradient(180deg, #1b2844 0%, #141d34 55%, #0e1424 100%);
+}
+body[data-lang="ko"] .feature-stage,
+body[data-lang="ko"] .culture-card,
+body[data-lang="ko"] .share-card {
+  border-radius: 26px;
+}
+
+/* --------------------------------------------------------------------------
+   6. SPANISH — Warm Nochevieja terracotta, amber gold, plum & Puerta del Sol
+   -------------------------------------------------------------------------- */
+body[data-lang="es"] {
+  --bg-page: #240c14;
+  --bg-surface: rgba(54, 18, 28, 0.8);
+  --bg-surface-strong: rgba(42, 12, 20, 0.94);
+  --border-subtle: rgba(246, 191, 92, 0.3);
+  --border-strong: rgba(246, 191, 92, 0.68);
+  --text-primary: #fff5e8;
+  --text-secondary: #f7d9b8;
+  --text-muted: #d9a98e;
+  --accent-primary: #f6b94c;
+  --accent-secondary: #ffde8f;
+  --accent-ink: #2b0c14;
+  --glow-color: rgba(246, 185, 76, 0.38);
+  --font-display: 'DM Serif Display', 'Cormorant Garamond', serif;
+  --font-accent: 'Cormorant Garamond', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(235, 116, 48, 0.24), transparent 54%),
+    linear-gradient(175deg, #3c121e 0%, #270b14 55%, #17060b 100%);
+}
+
+/* --------------------------------------------------------------------------
+   7. FRENCH — Parisian atelier noir, champagne gold, ivory & high-fashion serif
+   -------------------------------------------------------------------------- */
+body[data-lang="fr"] {
+  --bg-page: #0c0d14;
+  --bg-surface: rgba(22, 23, 34, 0.78);
+  --bg-surface-strong: rgba(16, 17, 26, 0.95);
+  --border-subtle: rgba(228, 197, 134, 0.28);
+  --border-strong: rgba(228, 197, 134, 0.66);
+  --text-primary: #fcf8ef;
+  --text-secondary: #e7decb;
+  --text-muted: #b6aa94;
+  --accent-primary: #e4c17a;
+  --accent-secondary: #f6e1ad;
+  --accent-ink: #12100a;
+  --glow-color: rgba(228, 193, 122, 0.34);
+  --font-display: 'Cormorant Garamond', 'Playfair Display', serif;
+  --font-accent: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+  background:
+    radial-gradient(circle at 50% 16%, rgba(228, 193, 122, 0.14), transparent 56%),
+    linear-gradient(180deg, #131524 0%, #0b0c14 56%, #07070c 100%);
+}
+body[data-lang="fr"] .hero-greeting {
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  font-size: clamp(2.8rem, 6.8vw, 5.4rem);
+}
+body[data-lang="fr"] .feature-stage,
+body[data-lang="fr"] .culture-card,
+body[data-lang="fr"] .share-card {
+  border-radius: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   8. GERMAN — Cozy alpine pine, snowy dusk, warm hearth amber & rose lucky pig
+   -------------------------------------------------------------------------- */
+body[data-lang="de"] {
+  --bg-page: #0c1f1a;
+  --bg-surface: rgba(18, 42, 36, 0.8);
+  --bg-surface-strong: rgba(14, 34, 29, 0.94);
+  --border-subtle: rgba(188, 224, 172, 0.28);
+  --border-strong: rgba(242, 184, 188, 0.64);
+  --text-primary: #f6faf2;
+  --text-secondary: #d4e8d5;
+  --text-muted: #9ec0a8;
+  --accent-primary: #7ed17c;
+  --accent-secondary: #f4b6c2;
+  --accent-ink: #0f2414;
+  --glow-color: rgba(126, 209, 124, 0.34);
+  --font-display: 'Fraunces', 'Lora', serif;
+  --font-accent: 'Lora', serif;
+  --font-body: 'Inter', sans-serif;
+  background:
+    radial-gradient(circle at 30% 18%, rgba(114, 198, 128, 0.14), transparent 50%),
+    radial-gradient(circle at 80% 76%, rgba(235, 166, 178, 0.12), transparent 50%),
+    linear-gradient(180deg, #102a24 0%, #0b1d18 58%, #071310 100%);
+}
+
+/* --------------------------------------------------------------------------
+   9. RUSSIAN — Frost royal blue, silver snowlight, pine green & ruby ornaments
+   -------------------------------------------------------------------------- */
+body[data-lang="ru"] {
+  --bg-page: #08182b;
+  --bg-surface: rgba(14, 34, 62, 0.78);
+  --bg-surface-strong: rgba(10, 26, 50, 0.94);
+  --border-subtle: rgba(198, 224, 255, 0.28);
+  --border-strong: rgba(242, 206, 126, 0.66);
+  --text-primary: #f4f8ff;
+  --text-secondary: #d2e4fa;
+  --text-muted: #9bb8db;
+  --accent-primary: #e8525d;
+  --accent-secondary: #f7d282;
+  --accent-ink: #fff8f0;
+  --glow-color: rgba(164, 212, 255, 0.34);
+  --font-display: 'Cormorant Infant', 'Spectral', serif;
+  --font-accent: 'Spectral', serif;
+  --font-body: 'Inter', sans-serif;
+  background:
+    radial-gradient(circle at 50% 12%, rgba(128, 190, 255, 0.22), transparent 56%),
+    linear-gradient(180deg, #0b2444 0%, #081930 56%, #040d1b 100%);
+}
+body[data-lang="ru"] .primary-btn {
+  color: #1c1012;
+  background: linear-gradient(135deg, #f7d282, #ffeab8);
+}
+
+/* --------------------------------------------------------------------------
+   10. ARABIC — RTL layout, lapis & emerald night sky (crescent-free!), gold stars
+   -------------------------------------------------------------------------- */
+body[data-lang="ar"] {
+  --bg-page: #071921;
+  --bg-surface: rgba(10, 36, 46, 0.8);
+  --bg-surface-strong: rgba(7, 27, 36, 0.95);
+  --border-subtle: rgba(235, 198, 112, 0.32);
+  --border-strong: rgba(235, 198, 112, 0.72);
+  --text-primary: #fcf6e8;
+  --text-secondary: #e8d9b8;
+  --text-muted: #b9ad8e;
+  --accent-primary: #e9bf5e;
+  --accent-secondary: #f9dfa0;
+  --accent-ink: #0b1b22;
+  --glow-color: rgba(233, 191, 94, 0.38);
+  --font-display: 'Amiri', 'Cairo', serif;
+  --font-accent: 'Reem Kufi', 'Cairo', sans-serif;
+  --font-body: 'Cairo', sans-serif;
+  direction: rtl;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(28, 112, 108, 0.24), transparent 52%),
+    radial-gradient(circle at 18% 72%, rgba(233, 191, 94, 0.14), transparent 52%),
+    linear-gradient(180deg, #09242f 0%, #071921 58%, #040f15 100%);
+}
+body[data-lang="ar"] .hero-greeting {
+  font-size: clamp(2.4rem, 5.8vw, 4.7rem);
+  line-height: 1.42;
+}
+body[data-lang="ar"] .ctrl-back .ctrl-icon {
+  transform: scaleX(-1);
+}
+body[data-lang="ar"] .feature-stage,
+body[data-lang="ar"] .culture-card,
+body[data-lang="ar"] .share-card {
+  border-radius: 28px 28px 10px 10px;
+}
+
+/* Distinct hero layout rhythms per culture */
+body.layout-asymmetric .hero-content {
+  align-items: flex-start;
+  text-align: start;
+  max-width: 780px;
+  margin-inline-end: auto;
+  margin-inline-start: clamp(0px, 6vw, 72px);
+}
+body.layout-asymmetric .hero-cta-row {
+  justify-content: flex-start;
+}
+
+body.layout-editorial .hero-content {
+  border-block: 1px solid var(--border-subtle);
+  padding-block: 38px;
+}
+
+body.layout-framed .hero-content {
+  padding: clamp(26px, 4.5vw, 48px);
+  border-radius: var(--radius-lg);
+  background: rgba(8, 12, 22, 0.28);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+body[data-lang="ja"].layout-framed .hero-content {
+  background: rgba(255, 250, 244, 0.62);
+}
+
+/* ==========================================================================
+   SIGNATURE INTERACTIVE WIDGET STYLES
+   ========================================================================== */
+
+/* --- Hindi: Diyas & Blooming Rangoli --- */
+.diya-rangoli-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.rangoli-canvas-area {
+  position: relative;
+  width: min(100%, 420px);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rangoli-svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 1s var(--ease-out-expo), opacity 0.8s ease;
+}
+.rangoli-petal-ring {
+  transform-origin: 200px 200px;
+  transition: transform 0.9s var(--ease-spring), opacity 0.7s ease;
+}
+.rangoli-bloomed .rangoli-petal-ring {
+  opacity: 1 !important;
+  transform: scale(1) rotate(0deg) !important;
+}
+.diya-ring-btn {
+  position: absolute;
+  width: 62px;
+  height: 62px;
+  margin: -31px 0 0 -31px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 206, 112, 0.4);
+  background: rgba(48, 10, 28, 0.84);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  transition: transform 0.28s var(--ease-spring), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+.diya-ring-btn:hover {
+  transform: scale(1.12);
+  border-color: #ffd76a;
+}
+.diya-ring-btn.lit {
+  border-color: #ffd76a;
+  background: rgba(94, 24, 22, 0.9);
+  box-shadow: 0 0 28px rgba(255, 168, 42, 0.72), 0 0 12px rgba(255, 232, 146, 0.8);
+}
+.diya-ring-btn svg {
+  width: 100%;
+  height: 100%;
+}
+.diya-flame {
+  opacity: 0;
+  transform-origin: 32px 26px;
+  transition: opacity 0.3s ease;
+}
+.diya-ring-btn.lit .diya-flame {
+  opacity: 1;
+  animation: gentlePulse 1.4s ease-in-out infinite;
+}
+.rangoli-center-name {
+  position: absolute;
+  max-width: 150px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: #fff6dc;
+  pointer-events: none;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+/* --- Japanese: Omikuji & Temple Bell --- */
+.jp-dual-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.jp-panel {
+  border: 1px solid rgba(186, 36, 42, 0.24);
+  background: rgba(255, 255, 255, 0.76);
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+.omikuji-slip {
+  width: 100%;
+  max-width: 260px;
+  min-height: 220px;
+  padding: 20px 18px;
+  background: linear-gradient(180deg, #fffdf9, #f7efe2);
+  border: 2px solid #b8212a;
+  box-shadow: 0 12px 26px rgba(96, 26, 26, 0.14);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  animation: fadeSlideUp 0.5s var(--ease-out-expo) both;
+}
+.omikuji-rank {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #b8212a;
+  letter-spacing: 0.15em;
+}
+.omikuji-recipient {
+  font-size: 0.9rem;
+  color: #5a3430;
+  border-bottom: 1px dashed rgba(184, 33, 42, 0.35);
+  padding-bottom: 6px;
+}
+.omikuji-text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #3a1f1c;
+}
+.temple-bell-btn {
+  width: 168px;
+  height: 184px;
+  border: none;
+  background: transparent;
+  padding: 8px;
+  transition: transform 0.25s ease;
+}
+.temple-bell-btn:hover {
+  transform: scale(1.04);
+}
+.temple-bell-btn.ringing {
+  animation: bellSwing 0.9s ease-in-out;
+}
+@keyframes bellSwing {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-9deg); }
+  45% { transform: rotate(8deg); }
+  70% { transform: rotate(-4deg); }
+  88% { transform: rotate(2deg); }
+}
+
+/* --- Chinese: Lucky Scrolls & Sky Lanterns --- */
+.zh-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.scroll-rack {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.lucky-scroll {
+  width: 82px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.scroll-rod {
+  width: 82px;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #f8d878, #b57718);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+.scroll-paper {
+  width: 66px;
+  height: 22px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #c41820, #980d14);
+  border-inline: 2px solid #f4c353;
+  color: #ffe394;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.18em;
+  transition: height 0.75s var(--ease-out-expo), padding 0.4s ease;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.32);
+}
+.lucky-scroll.open .scroll-paper {
+  height: 206px;
+  padding: 14px 0;
+}
+.lantern-sky {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #1b070e 0%, #4a0a14 100%);
+  border: 1px solid rgba(246, 196, 83, 0.35);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.floating-lantern {
+  position: absolute;
+  bottom: -90px;
+  width: 68px;
+  padding: 10px 6px 12px;
+  border-radius: 26px 26px 12px 12px;
+  background: radial-gradient(circle at 50% 62%, #fff0a8 0%, #ff9d36 52%, #c73218 100%);
+  box-shadow: 0 0 28px rgba(255, 168, 56, 0.7);
+  color: #4f1006;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.25;
+  animation: lanternRise 6.2s ease-out forwards;
+  word-break: break-word;
+}
+@keyframes lanternRise {
+  0% { transform: translateY(0) translateX(0) scale(0.9); opacity: 0.96; }
+  50% { transform: translateY(-195px) translateX(12px) scale(1); opacity: 1; }
+  100% { transform: translateY(-340px) translateX(-8px) scale(0.84); opacity: 0; }
+}
+
+/* --- English: Countdown, Fireworks Pad & Resolution Card --- */
+.en-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.countdown-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.count-box {
+  padding: 14px 8px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid var(--border-subtle);
+  text-align: center;
+}
+.count-val {
+  display: block;
+  font-family: var(--font-accent);
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+.count-lbl {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+.firework-pad {
+  position: relative;
+  height: 220px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 50% 80%, rgba(241, 198, 98, 0.14), rgba(4, 8, 22, 0.9));
+  border: 1px dashed var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  cursor: crosshair;
+  overflow: hidden;
+  user-select: none;
+}
+.resolution-card {
+  padding: 22px;
+  border-radius: 18px;
+  background: linear-gradient(155deg, rgba(24, 34, 72, 0.8), rgba(10, 15, 34, 0.92));
+  border: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.resolution-preview {
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-inline-start: 3px solid var(--accent-primary);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.08rem;
+  color: var(--accent-secondary);
+  min-height: 76px;
+}
+
+/* --- Korean: Bokjumeoni Lucky Pouch & Tteokguk Bowl --- */
+.ko-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+}
+.ko-panel {
+  padding: 24px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+.pouch-btn {
+  width: 150px;
+  height: 150px;
+  border: none;
+  background: transparent;
+  transition: transform 0.35s var(--ease-spring);
+}
+.pouch-btn:hover {
+  transform: scale(1.07) rotate(-3deg);
+}
+.pouch-btn.opened {
+  transform: scale(1.08);
+}
+.tteokguk-bowl {
+  width: 220px;
+  height: 150px;
+}
+.topping-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.topping-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.topping-btn.added {
+  background: var(--accent-primary);
+  color: var(--accent-ink);
+  border-color: var(--accent-primary);
+}
+
+/* --- Spanish: 12 Lucky Grapes & Campanadas --- */
+.es-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.grapes-cluster {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(40px, 56px));
+  gap: 10px;
+  justify-content: center;
+}
+.grape-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 224, 150, 0.45);
+  background: radial-gradient(circle at 35% 32%, #d8f289, #6ea82f 65%, #3f6d17);
+  color: #162407;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.32);
+  transition: transform 0.25s var(--ease-spring), opacity 0.25s ease, filter 0.25s ease;
+}
+.grape-btn:hover {
+  transform: scale(1.12);
+}
+.grape-btn.eaten {
+  opacity: 0.28;
+  transform: scale(0.75);
+  filter: grayscale(0.4);
+}
+.grape-progress {
+  font-family: var(--font-accent);
+  font-size: 1.5rem;
+  color: var(--accent-secondary);
+}
+
+/* --- French: Champagne Pop & Bubbles --- */
+.fr-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.champagne-stage {
+  position: relative;
+  width: 240px;
+  height: 270px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.champagne-cork {
+  position: absolute;
+  top: 72px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 36px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #b88a56, #e5be8c, #9f6f3e);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.38);
+  transition: transform 0.75s cubic-bezier(0.2, 0.9, 0.25, 1), opacity 0.75s ease;
+}
+.champagne-stage.popped .champagne-cork {
+  transform: translate(28px, -170px) rotate(220deg);
+  opacity: 0;
+}
+.champagne-toast-card {
+  max-width: 460px;
+  padding: 18px 24px;
+  border: 1px solid var(--border-strong);
+  background: rgba(228, 193, 122, 0.1);
+  border-radius: 4px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--accent-secondary);
+}
+
+/* --- German: Lucky Pig (Glücksschwein) & Four-Leaf Clover --- */
+.de-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.pig-stage {
+  width: 220px;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.pig-btn {
+  border: none;
+  background: transparent;
+  width: 200px;
+  height: 170px;
+  transition: transform 0.22s var(--ease-spring);
+}
+.pig-btn:hover {
+  transform: scale(1.06);
+}
+.pig-btn.shake {
+  animation: pigShake 0.42s ease;
+}
+@keyframes pigShake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-7deg) scale(1.04); }
+  50% { transform: rotate(7deg) scale(1.04); }
+  75% { transform: rotate(-4deg); }
+}
+.clover-reveal {
+  padding: 20px 26px;
+  border-radius: 20px;
+  border: 1.5px solid #7ed17c;
+  background: rgba(28, 70, 44, 0.56);
+  text-align: center;
+  max-width: 460px;
+  animation: modalRise 0.5s var(--ease-out-expo) both;
+}
+
+/* --- Russian: Decorate Yolka & Ded Moroz Gift --- */
+.ru-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+.tree-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.yolka-svg {
+  width: min(100%, 280px);
+  height: auto;
+}
+.ornament-palette {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.ornament-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s var(--ease-spring);
+}
+.ornament-btn:hover {
+  transform: scale(1.16);
+}
+.gift-box-btn {
+  border: none;
+  background: transparent;
+  width: 170px;
+  height: 170px;
+  transition: transform 0.3s var(--ease-spring);
+}
+.gift-box-btn:hover {
+  transform: scale(1.07);
+}
+.ru-gift-card {
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--border-strong);
+  text-align: center;
+  animation: fadeSlideUp 0.5s var(--ease-out-expo) both;
+}
+
+/* --- Arabic: Ornate Geometric Lanterns (Crescent-Free!) --- */
+.ar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+.lantern-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 720px;
+}
+.ar-lantern-btn {
+  border: 1px solid var(--border-subtle);
+  background: rgba(6, 20, 28, 0.72);
+  border-radius: 24px 24px 10px 10px;
+  padding: 14px 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.3s var(--ease-spring), border-color 0.3s ease, box-shadow 0.35s ease;
+}
+.ar-lantern-btn:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+}
+.ar-lantern-btn.lit {
+  border-color: var(--accent-primary);
+  background: rgba(26, 62, 66, 0.72);
+  box-shadow: 0 0 32px rgba(233, 191, 94, 0.45);
+}
+.ar-lantern-btn svg {
+  width: 68px;
+  height: 92px;
+}
+.ar-lantern-glow {
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+.ar-lantern-btn.lit .ar-lantern-glow {
+  opacity: 1;
+}
+.ar-blessing-panel {
+  width: 100%;
+  max-width: 560px;
+  padding: 24px;
+  border-radius: 20px;
+  border: 1.5px solid var(--border-strong);
+  background: rgba(12, 42, 48, 0.72);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: fadeSlideUp 0.55s var(--ease-out-expo) both;
+}
+.ar-geo-star {
+  width: 96px;
+  height: 96px;
+  animation: slowSpin 36s linear infinite;
+}
+
+/* Mobile tweak for grapes grid */
+@media (max-width: 440px) {
+  .grapes-cluster {
+    grid-template-columns: repeat(4, minmax(40px, 52px));
+  }
+  .countdown-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
